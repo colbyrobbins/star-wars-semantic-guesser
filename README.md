@@ -11,8 +11,8 @@ A Contexto-style semantic word-guessing game built in Google Colab, powered by a
 
 ## Files
 
-- `star_wars_contexto.ipynb` — the full Colab notebook: preprocessing, CBOW model training, Word2Vec benchmark, and the guessing game loop.
-- `StarWars_EpisodeIV_script.txt`, `StarWars_EpisodeV_script.txt`, `StarWars_EpisodeVI_script.txt` — the original trilogy scripts used as the training corpus.
+- `star_wars_contexto.ipynb` : the full Colab notebook: preprocessing, CBOW model training, Word2Vec benchmark, and the guessing game loop.
+- `StarWars_EpisodeIV_script.txt`, `StarWars_EpisodeV_script.txt`, `StarWars_EpisodeVI_script.txt` : the original trilogy scripts used as the training corpus.
 
 ## Tech
 
